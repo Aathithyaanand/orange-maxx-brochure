@@ -1,0 +1,46 @@
+ORANGE MAXX — DIGITAL BROCHURE & USER GUIDE
+Live Website: https://v0-orangemaxxshop.vercel.app/
+
+============================================================
+1. WHAT IS THE ORANGE MAXX DIGITAL BROCHURE?
+============================================================
+This is a live digital brochure and online product catalog 
+built for Orange Maxx, a retail clothing store in Kumbakonam. 
+It allows customers to browse 400+ clothing items online and 
+place inquiries or orders directly through WhatsApp.
+
+============================================================
+2. HOW TO USE THE WEBSITE (FOR CUSTOMERS)
+============================================================
+
+A. Home Page
+   - Visit https://v0-orangemaxxshop.vercel.app/ to view the 
+     main landing page, featured collections, and quick links.
+
+B. Product Catalog
+   - Browse the organized catalog of 400+ retail clothing 
+     items across categories.
+   - View product details and select items of interest.
+
+C. Direct WhatsApp Ordering
+   - Use the built-in WhatsApp ordering workflow to send 
+     product inquiries or place orders directly with the 
+     store team—no account signup required.
+
+D. About Us
+   - Learn about Orange Maxx's background, store story, and 
+     key highlights.
+
+E. Contact Us
+   - View store contact details, submit feedback through the 
+     contact form, or reach out directly via WhatsApp.
+
+============================================================
+3. FOR STORE ADMINISTRATORS
+============================================================
+- Authorized staff can use the internal Admin Dashboard to 
+  manage store settings, add or update products, organize 
+  categories, and review customer feedback.
+- Note: Production source code, database credentials, and 
+  environment configurations are kept private for live 
+  store operations.
